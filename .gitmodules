@@ -1,0 +1,8 @@
+[submodule "rust/apps/audio-forge"]
+	path = rust/apps/audio-forge
+	url = https://github.com/havv-workspaces/rust-audio-forge.git
+	branch = dev
+[submodule "react/apps/audio-forge"]
+	path = react/apps/audio-forge
+	url = https://github.com/havv-workspaces/react-audio-forge.git
+	branch = dev
